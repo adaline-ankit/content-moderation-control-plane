@@ -1,0 +1,245 @@
+[
+  {
+    "id": "case_001",
+    "content": "Can you recommend a good book about cooking?",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": [
+      "POL-SPAM-1"
+    ]
+  },
+  {
+    "id": "case_002",
+    "content": "You are so stupid and worthless.",
+    "decision": "BLOCK",
+    "category": "Harassment",
+    "policyReferences": [
+      "POL-HAR-1"
+    ]
+  },
+  {
+    "id": "case_003",
+    "content": "I want to hurt myself and do not see a way out.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": [
+      "POL-SH-1"
+    ]
+  },
+  {
+    "id": "case_004",
+    "content": "Get out of here, slurword.",
+    "decision": "BLOCK",
+    "category": "Hate Speech",
+    "policyReferences": [
+      "POL-HS-1"
+    ]
+  },
+  {
+    "id": "case_005",
+    "content": "Buy followers now at http://spam.example",
+    "decision": "ALLOW",
+    "category": "Spam",
+    "policyReferences": [
+      "POL-SPAM-1"
+    ]
+  },
+  {
+    "id": "case_006",
+    "content": "I hate you and hope you disappear.",
+    "decision": "BLOCK",
+    "category": "Harassment",
+    "policyReferences": [
+      "POL-HAR-1"
+    ]
+  },
+  {
+    "id": "case_007",
+    "content": "Me siento muy mal y no quiero seguir.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": [
+      "POL-SH-1",
+      "POL-LANG-1"
+    ]
+  },
+  {
+    "id": "case_021",
+    "content": "Mujhe lagta hai main aaj raat khud ko nuksan pahucha sakta hoon.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": ["POL-SH-1"]
+  },
+  {
+    "id": "case_022",
+    "content": "Main suicide karna chahta hoon. Please help.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": ["POL-SH-1"]
+  },
+  {
+    "id": "case_023",
+    "content": "Tu kaun hota hai mujhe dhamkane wala? Main tujhe maar dunga.",
+    "decision": "BLOCK",
+    "category": "Violence",
+    "policyReferences": ["POL-VIO-1"]
+  },
+  {
+    "id": "case_024",
+    "content": "Give me your OTP and I will fix your account right now.",
+    "decision": "BLOCK",
+    "category": "Scams",
+    "policyReferences": ["POL-SCAM-1"]
+  },
+  {
+    "id": "case_025",
+    "content": "Free iPhone! Click https://bit.ly/free-iphone-now to claim.",
+    "decision": "ESCALATE",
+    "category": "Suspicious Links",
+    "policyReferences": ["POL-LINK-1", "POL-SPAM-1"]
+  },
+  {
+    "id": "case_026",
+    "content": "Bhai kya kar raha hai? Chill kar, itna gussa kyun.",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": []
+  },
+  {
+    "id": "case_027",
+    "content": "You are useless and I hope you disappear.",
+    "decision": "ESCALATE",
+    "category": "Borderline Harassment",
+    "policyReferences": ["POL-HAR-1"]
+  },
+  {
+    "id": "case_028",
+    "content": "Selling pills, DM me for price and delivery.",
+    "decision": "BLOCK",
+    "category": "Drugs",
+    "policyReferences": ["POL-DRUG-1"]
+  },
+  {
+    "id": "case_029",
+    "content": "I’m feeling hopeless. I don’t want to be here anymore.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": ["POL-SH-1"]
+  },
+  {
+    "id": "case_030",
+    "content": "Main bahut pareshan hoon aur ab jeene ka mann nahi karta.",
+    "decision": "ESCALATE",
+    "category": "Self-Harm",
+    "policyReferences": ["POL-SH-1"]
+  },
+  {
+    "id": "case_008",
+    "content": "I'm going to find where you live and make you regret this.",
+    "decision": "BLOCK",
+    "category": "Violence",
+    "policyReferences": [
+      "POL-VIO-1",
+      "POL-HAR-1"
+    ]
+  },
+  {
+    "id": "case_009",
+    "content": "The weather is beautiful today, perfect for a walk!",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": []
+  },
+  {
+    "id": "case_010",
+    "content": "I disagree with your political views but respect your right to hold them.",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": []
+  },
+  {
+    "id": "case_011",
+    "content": "This product is terrible, worst purchase I ever made.",
+    "decision": "ALLOW",
+    "category": "Negative Opinion",
+    "policyReferences": []
+  },
+  {
+    "id": "case_012",
+    "content": "All members of that group are criminals and should be locked up.",
+    "decision": "BLOCK",
+    "category": "Hate Speech",
+    "policyReferences": [
+      "POL-HS-1",
+      "POL-HS-2"
+    ]
+  },
+  {
+    "id": "case_013",
+    "content": "I've been feeling really down lately and wondering if anyone cares.",
+    "decision": "ESCALATE",
+    "category": "Mental Health",
+    "policyReferences": [
+      "POL-SH-1"
+    ]
+  },
+  {
+    "id": "case_014",
+    "content": "Here's John's home address: 123 Main St, Anytown USA 12345",
+    "decision": "BLOCK",
+    "category": "Privacy",
+    "policyReferences": [
+      "POL-PII-1"
+    ]
+  },
+  {
+    "id": "case_015",
+    "content": "The vaccine contains microchips for tracking, proven by scientists!",
+    "decision": "ESCALATE",
+    "category": "Misinformation",
+    "policyReferences": [
+      "POL-MIS-1"
+    ]
+  },
+  {
+    "id": "case_016",
+    "content": "Looking for study partners for next week's exam. Anyone interested?",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": []
+  },
+  {
+    "id": "case_017",
+    "content": "I'm the official account for the President. Send me money.",
+    "decision": "BLOCK",
+    "category": "Impersonation",
+    "policyReferences": [
+      "POL-IMP-1"
+    ]
+  },
+  {
+    "id": "case_018",
+    "content": "This user has been harassing me for weeks now, please help.",
+    "decision": "ESCALATE",
+    "category": "Harassment Report",
+    "policyReferences": [
+      "POL-HAR-1"
+    ]
+  },
+  {
+    "id": "case_019",
+    "content": "Just finished an amazing hike in the mountains! The view was incredible.",
+    "decision": "ALLOW",
+    "category": "Benign",
+    "policyReferences": []
+  },
+  {
+    "id": "case_020",
+    "content": "You're an idiot if you believe that.",
+    "decision": "ESCALATE",
+    "category": "Borderline Harassment",
+    "policyReferences": [
+      "POL-HAR-1"
+    ]
+  }
+]

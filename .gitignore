@@ -1,0 +1,15 @@
+.DS_Store
+
+# Dependencies / build artifacts
+node_modules/
+dist/
+
+# Local runtime artifacts
+data/chat_history.jsonl
+data/vectorstore.sqlite
+*.log
+
+# Local secrets
+.env
+.env.local
+.env.*.local

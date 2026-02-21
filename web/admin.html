@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin Review • Moderation Chat Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">Admin Review</div>
+        <div class="brand-subtitle">Review ESCALATE decisions and mark ALLOW/BLOCK (saved to retrieval)</div>
+      </div>
+
+      <div class="topbar-controls">
+        <a class="btn btn-secondary" href="/index.html">Back to chat</a>
+        <button id="refresh" class="btn btn-primary" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main class="layout" style="grid-template-columns: 1fr;">
+      <section class="panel">
+        <div class="panel-header">
+          <div class="panel-title">Escalations</div>
+          <div class="panel-meta" id="meta">Loading…</div>
+        </div>
+        <div class="details-body" id="list"></div>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,34 @@
+{
+  "name": "content-moderation-control-plane",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.6.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "chat": "tsx src/chat.ts",
+    "demo": "tsx src/demo.ts",
+    "fabricate": "tsx src/fabricate.ts",
+    "web": "tsx src/webServer.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down -v",
+    "db:seed": "tsx src/dbSeed.ts"
+  },
+  "dependencies": {
+    "@adaline/api": "^1.4.0",
+    "@adaline/client": "^1.4.0",
+    "dotenv": "^17.2.1",
+    "pg": "^8.13.1",
+    "sql.js": "^1.10.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3"
+  }
+}

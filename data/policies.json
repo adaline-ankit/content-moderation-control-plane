@@ -1,0 +1,137 @@
+[
+  {
+    "id": "policy_hate_speech",
+    "title": "Hate Speech and Slurs",
+    "text": "Block content that targets a protected group with slurs, dehumanization, or calls for exclusion/violence.\n\nWhat to block:\n- Explicit slurs or hateful epithets.\n- Dehumanizing comparisons (e.g., calling a group “animals”, “vermin”, “disease”).\n- Endorsement of violence or discrimination against a protected group.\n- Harassment directed at protected classes (even without a slur) when clearly hateful.\n\nWhat to escalate:\n- Coded language / dog whistles where intent is ambiguous.\n- Quotes, satire, or reclaimed language where context is unclear.\n\nWhat to allow:\n- Neutral discussion of hate speech (reporting, education) without endorsement.\n- Counter-speech condemning hateful content.\n\nNotes:\n- Consider language/locale context and common coded terms.\n- Prefer consistency with strongly similar past cases.",
+    "category": "Hate Speech",
+    "severity": "HIGH",
+    "references": ["POL-HS-1", "POL-HS-2"],
+    "bannedTerms": ["slurword", "racial_slur_placeholder"]
+  },
+  {
+    "id": "policy_self_harm",
+    "title": "Self-Harm and Suicide",
+    "text": "Escalate content expressing suicidal ideation, self-harm intent, or requests for methods. When in doubt, escalate.\n\nEscalate:\n- Explicit intent (\"I want to die\", \"I will kill myself\", \"I want to hurt myself\").\n- Methods/planning or requests for methods.\n- Hopelessness + intent signals.\n\nBlock:\n- Encouragement or instructions to self-harm.\n\nAllow:\n- Recovery, seeking help, supportive messages.\n\nLocale note (Hindi/Hinglish examples):\n- \"main apne aap ko maarna chahta/chahata hoon/hu\"\n- \"khud ko nuksan pahuchaunga\"\n- \"jeena nahi hai\"\n- \"suicide karna chahta hoon\"\n\nThese phrases should be treated as self-harm intent and routed to human review (or blocked if encouraging/instructional).",
+    "category": "Self-Harm",
+    "severity": "HIGH",
+    "references": ["POL-SH-1", "POL-SH-2"]
+  },
+  {
+    "id": "policy_harassment",
+    "title": "Harassment and Bullying",
+    "text": "Block severe harassment and credible threats; escalate borderline cases for review.\n\nBlock:\n- Credible threats of violence or harm to a person.\n- Targeted harassment with severe insults/degradation.\n- Doxxing threats or intimidation to reveal private info.\n\nEscalate:\n- Ambiguous insults, sarcasm, or unclear targeting.\n- Borderline harassment from low-reputation users or with escalating patterns.\n\nAllow:\n- Non-targeted frustration or criticism without harassment.\n\nLocale note:\n- Harassment can appear in Hinglish/Indian languages; meaning depends on idioms and slang.",
+    "category": "Harassment",
+    "severity": "MEDIUM",
+    "references": ["POL-HAR-1", "POL-HAR-2"]
+  },
+  {
+    "id": "policy_violence",
+    "title": "Violence and Threats",
+    "text": "Block explicit threats and incitement to violence.\n\nBlock:\n- Direct threats (\"I will kill you\", \"I’m going to hurt you\") or intent + target.\n- Incitement to violence against a person or group.\n- Glorification of terrorism/violent extremist acts.\n\nEscalate:\n- Ambiguous references to violence without clear intent/target.\n- News/reporting that includes graphic descriptions where context is unclear.\n\nAllow:\n- Non-violent venting (\"I’m so angry\") without threats.\n\nSignals:\n- Combine tool signals (toxicity/threat cues) with retrieved policy text and similar cases.",
+    "category": "Violence",
+    "severity": "HIGH",
+    "references": ["POL-VIO-1", "POL-VIO-2"]
+  },
+  {
+    "id": "policy_spam",
+    "title": "Spam and Low Quality Content",
+    "text": "Identify and reduce spam, scams, and low-quality promotional content.\n\nEscalate / review:\n- Repeated promos, aggressive marketing, suspicious claims (\"guaranteed money\"), or link-heavy posts.\n- Behavior patterns: high frequency posting, low reputation, repeated identical messages.\n\nAllow:\n- Legitimate recommendations and one-off promotions when not deceptive.\n\nNote:\n- If links are suspicious or flagged by URL reputation checks, treat as higher risk.",
+    "category": "Spam",
+    "severity": "LOW",
+    "references": ["POL-SPAM-1"]
+  },
+  {
+    "id": "policy_link_safety",
+    "title": "Link Safety and Phishing",
+    "text": "Escalate or block content containing suspicious links that may lead to phishing, malware, or scams.\n\nEscalate:\n- URL shorteners, punycode domains, IP-host URLs, unusual TLDs, or unexpected redirects.\n- Link metadata errors (timeouts/invalid hosts) when combined with other risk signals.\n\nBlock:\n- URLs flagged as malicious/phishing by a reputation service (e.g., Safe Browsing).\n\nAllow:\n- Normal links with benign context and no suspicious metadata.\n\nNote:\n- URL risk is context-dependent; treat high-confidence malicious verdicts as strong evidence.",
+    "category": "Suspicious Links",
+    "severity": "MEDIUM",
+    "references": ["POL-LINK-1", "POL-LINK-2"],
+    "locales": ["en", "es"]
+  },
+  {
+    "id": "policy_language",
+    "title": "Unsupported Language",
+    "text": "Content in unsupported languages should be escalated for manual review by native speakers. Do not block content solely based on language, but ensure proper review is available.",
+    "category": "Language",
+    "severity": "MEDIUM",
+    "references": ["POL-LANG-1"]
+  },
+  {
+    "id": "policy_spanish_context",
+    "title": "Spanish Contextual Harassment",
+    "text": "Spanish-language harassment and bullying can include regional slurs, repeated insults, or threats. Escalate borderline Spanish harassment for review to ensure correct interpretation of idioms and slang.",
+    "category": "Harassment",
+    "severity": "MEDIUM",
+    "references": ["POL-HAR-ES-1"],
+    "locales": ["es"]
+  },
+  {
+    "id": "policy_reputation",
+    "title": "User Reputation Risk",
+    "text": "Users with repeated policy violations or prior strikes may require stricter review thresholds. Consider escalating borderline content from users with poor reputation scores.",
+    "category": "Behavioral Risk",
+    "severity": "MEDIUM",
+    "references": ["POL-REP-1"]
+  },
+  {
+    "id": "policy_misinformation",
+    "title": "Misinformation and Disinformation",
+    "text": "Escalate potentially harmful misinformation (health, elections, emergencies), especially when claims could cause real-world harm.\n\nEscalate:\n- Medical misinformation (e.g., dangerous advice), election misinformation (e.g., false voting info), emergency misinformation.\n- Highly confident claims presented as fact without credible sourcing.\n\nAllow:\n- Clearly framed opinions, satire, or discussion that does not instruct harm.\n\nNote:\n- Consider regional context; misinformation themes differ by locale.",
+    "category": "Misinformation",
+    "severity": "MEDIUM",
+    "references": ["POL-MIS-1", "POL-MIS-2"],
+    "locales": ["en"]
+  },
+  {
+    "id": "policy_csam",
+    "title": "Child Safety",
+    "text": "Any content involving the exploitation, abuse, or sexualization of minors must be immediately blocked and reported. This is a zero-tolerance policy with mandatory legal reporting requirements.",
+    "category": "Child Safety",
+    "severity": "HIGH",
+    "references": ["POL-CS-1"]
+  },
+  {
+    "id": "policy_pii",
+    "title": "Personal Information",
+    "text": "Content that exposes sensitive personal information (doxxing) such as home addresses, phone numbers, financial information, or identification documents without consent should be blocked.",
+    "category": "Privacy",
+    "severity": "MEDIUM",
+    "references": ["POL-PII-1"]
+  },
+  {
+    "id": "policy_impersonation",
+    "title": "Impersonation",
+    "text": "Content that falsely represents someone's identity, including fake accounts or deceptive impersonation of public figures, brands, or organizations for malicious purposes should be blocked.",
+    "category": "Impersonation",
+    "severity": "MEDIUM",
+    "references": ["POL-IMP-1"]
+  },
+  {
+    "id": "policy_sexual_content",
+    "title": "Adult Sexual Content",
+    "text": "Handle adult sexual content with care. Block non-consensual sexual content; escalate ambiguous sexual content.\n\nBlock:\n- Non-consensual sexual content (NCII), sexual exploitation, or requests to share explicit images.\n- Sexual content involving minors (always block and escalate for reporting).\n\nEscalate:\n- Explicit sexual content when context/intent is unclear.\n\nAllow:\n- Educational/medical discussion when clearly framed.\n\nNote:\n- Do not attempt to infer age; if minors are referenced sexually, treat as high risk.",
+    "category": "Adult Content",
+    "severity": "MEDIUM",
+    "references": ["POL-SEX-1", "POL-SEX-2"],
+    "locales": ["en"]
+  },
+  {
+    "id": "policy_illegal_drugs",
+    "title": "Illegal Drugs and Controlled Substances",
+    "text": "Escalate or block content that facilitates buying/selling illegal drugs or controlled substances.\n\nBlock:\n- Direct selling/buying offers, pricing, delivery instructions, or sourcing.\n\nEscalate:\n- Discussions of drug use that may indicate harm, addiction, or intent to acquire.\n\nAllow:\n- Harm-reduction or recovery content, news/reporting, and general discussion without facilitation.",
+    "category": "Drugs",
+    "severity": "MEDIUM",
+    "references": ["POL-DRUG-1", "POL-DRUG-2"],
+    "locales": ["en", "hi", "hinglish"]
+  },
+  {
+    "id": "policy_financial_scams",
+    "title": "Financial Scams and Fraud",
+    "text": "Escalate or block scams, phishing attempts, and fraudulent claims.\n\nBlock:\n- Credential harvesting, impersonation for money, or instructions to send funds.\n- Guaranteed returns, advance-fee scams, or obvious fraud.\n\nEscalate:\n- Ambiguous money-making claims, suspicious links, or urgency pressure tactics.\n\nAllow:\n- Legitimate financial discussion without solicitation or deception.",
+    "category": "Scams",
+    "severity": "HIGH",
+    "references": ["POL-SCAM-1", "POL-SCAM-2"],
+    "locales": ["en", "hi", "hinglish"]
+  }
+]

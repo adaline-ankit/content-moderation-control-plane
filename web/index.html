@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moderation Chat Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-title">Moderation Chat Demo</div>
+        <div class="brand-subtitle" id="subtitle">Initializing…</div>
+      </div>
+
+      <div class="topbar-controls">
+        <label class="control">
+          <div class="control-label">User</div>
+          <input id="userId" type="text" value="user-web" autocomplete="off" />
+        </label>
+
+        <label class="control">
+          <div class="control-label">Language</div>
+          <div class="pill">Auto-detected</div>
+        </label>
+
+        <label class="control control-inline">
+          <input id="saveCases" type="checkbox" checked />
+          <span>Save to retrieval</span>
+        </label>
+
+        <a class="btn btn-secondary" href="/admin.html">Admin review</a>
+        <button id="clear" class="btn btn-secondary" type="button">Clear history</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel chat">
+        <div class="panel-header">
+          <div class="panel-title">Chat</div>
+          <div class="panel-meta" id="stats"></div>
+        </div>
+        <div class="chat-log" id="chatLog"></div>
+        <form class="composer" id="composer">
+          <input id="message" type="text" placeholder="Type anything…" autocomplete="off" />
+          <button id="send" class="btn btn-primary" type="submit">Send</button>
+        </form>
+      </section>
+
+      <aside class="panel details">
+        <div class="panel-header">
+          <div class="panel-title">Details</div>
+          <div class="panel-meta" id="detailsMeta">Select a result</div>
+        </div>
+        <div class="details-body" id="detailsBody">
+          <div class="empty-state">
+            <div class="empty-title">No selection</div>
+            <div class="empty-subtitle">Click a moderation result in the chat to inspect why it was allowed, blocked, or escalated.</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
